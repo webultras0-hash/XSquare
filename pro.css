@@ -16,3 +16,92 @@ footer{background:#0e192f}.footer-links small{color:#aebbd0}.mobile-cta{backgrou
 @media(max-width:900px){.showcase-media{height:220px}}
 @media(max-width:670px){.brand-symbol{width:30px;height:29px}.brand .brand-symbol img{width:30px;height:auto}.wordmark{font-size:25px}.footer-inner{grid-template-columns:1fr}.footer-brand{justify-self:start}.showcase-grid{grid-template-columns:minmax(0,1fr);gap:12px}.product-showcase{margin:29px 0 23px}.showcase-heading h3{font-size:24px}.showcase-media{height:auto;min-height:0;padding:12px}.showcase-media img{width:100%;height:auto;max-height:none}.receipt-card .showcase-media img{width:auto;max-height:290px;height:290px}.showcase-copy{padding:13px 15px 16px}}
 @media(prefers-reduced-motion:reduce){.hero-product{animation:none}.showcase-card:hover{transform:none}}
+
+/* Layout refinement: consistent gutters, compact sections and a dedicated footer. */
+html{scroll-padding-top:88px;scroll-padding-bottom:0}
+body{overflow-wrap:break-word}
+.container{width:100%;max-width:1180px}
+.hero{padding-block:52px 44px}
+.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:36px}
+.hero h1{font-size:clamp(39px,4.2vw,57px);letter-spacing:-2px;text-wrap:balance}
+.hero-copy .intro{max-width:540px}
+.hero-product .product-caption{max-width:none;margin-inline:0}
+.offer{max-width:none}
+.section{padding-block:48px}
+.section-title{margin-bottom:24px}
+.section-title p{margin-bottom:0}
+.benefits-grid{gap:16px}
+.benefits-grid article,.timeline li,.showcase-card,.enquiry form{min-width:0}
+.timeline{gap:14px}
+.product-showcase{margin:30px 0 24px}
+.showcase-grid{align-items:stretch}
+.showcase-card{display:flex;flex-direction:column}
+.showcase-media{display:flex;justify-content:center;align-items:center;flex-shrink:0;min-width:0}
+.showcase-media img{max-width:100%;object-fit:contain}
+.showcase-copy{flex:1}
+.integration{padding-block:30px}
+.integration-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.enquiry-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px}
+.enquiry form{max-width:none}
+.enquiry-copy ul{margin-bottom:0}
+#site-footer{display:block;position:relative;background:#0c172b;border-top:1px solid #3a4965;padding:36px 0 18px;margin:0;isolation:isolate}
+.footer-main{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,.85fr) minmax(0,.95fr) minmax(0,1.25fr);gap:25px;align-items:start}
+.footer-main>*{min-width:0}
+.footer-company .brand{margin-bottom:12px}
+.footer-company p,.footer-company address,.footer-action p{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 12px;font-style:normal}
+.footer-company address{margin:6px 0 0}
+.footer-company strong{font-size:14px}
+.footer-main h3{margin:0 0 10px;font-size:15px;color:var(--ink)}
+.footer-nav{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.footer-nav h3{margin-bottom:2px}
+.footer-nav a{font-size:14px;color:var(--muted)}
+.footer-nav a:hover,.footer-bottom a:hover{color:var(--purple)}
+.footer-action .btn{min-height:43px;padding:10px 16px}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);margin-top:24px;padding-top:15px;color:var(--muted)}
+.footer-bottom small,.footer-bottom a{font-size:12px}
+@media(max-width:900px){.hero-grid{gap:25px}.hero h1{font-size:clamp(38px,5vw,50px)}.footer-main{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:20px}.footer-action{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px}.footer-action p{margin-bottom:10px}.enquiry-grid{gap:25px}}
+@media(max-width:670px){
+html{scroll-padding-top:76px;scroll-padding-bottom:76px}
+body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
+.container{padding-inline:18px}
+.header-inner{height:60px}
+.hero{padding-block:22px 20px}
+.hero-grid,.integration-inner,.enquiry-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+.hero h1{font-size:clamp(32px,8.9vw,43px);line-height:1.1;letter-spacing:-1.45px;text-wrap:initial}
+.hero-copy .intro{margin-bottom:13px}
+.hero-checks{margin-top:10px}
+.hero-product .product-caption{margin:9px 0 0;padding:11px;max-width:none}
+.hero-product figure img{aspect-ratio:1100/521;object-fit:contain}
+.trust-inner{padding-block:15px;gap:10px}
+.section{padding-block:28px}
+.section-title{margin-bottom:17px}
+.section h2{margin-bottom:8px}
+.logo-grid{gap:8px}
+.benefits-grid{gap:9px}
+.timeline{padding-left:0;gap:10px;margin-bottom:20px}
+.timeline:before{left:30px}
+.timeline li{padding:13px 12px;grid-template-columns:40px minmax(0,1fr);gap:9px}
+.timeline li:after{bottom:-11px;height:11px}
+.product-showcase{margin:22px 0 18px}
+.showcase-heading{margin-bottom:14px}
+.showcase-grid{gap:10px}
+.showcase-media{padding:10px;min-height:0}
+.showcase-copy{padding:12px 14px 14px}
+.receipt-card .showcase-media img{max-height:270px;height:270px}
+.integration-inner{gap:13px}
+.enquiry-grid{gap:16px}
+.enquiry form{padding:18px;max-width:none}
+#site-footer{padding:24px 0 14px}
+.footer-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:19px 12px}
+.footer-company,.footer-action{grid-column:1/-1}
+.footer-company .brand{margin-bottom:8px}
+.footer-company p{margin-bottom:9px}
+.footer-nav{gap:7px}
+.footer-action{padding-top:13px}
+.footer-action .btn{width:100%}
+.footer-bottom{margin-top:17px;padding-top:12px;flex-wrap:wrap}
+.footer-bottom small{max-width:75%}
+.mobile-cta{display:block;position:fixed;bottom:0;left:0;right:0;z-index:40;padding:8px 13px calc(8px + env(safe-area-inset-bottom,0px));background:#14223d;border-top:1px solid #40516e}
+.mobile-cta .btn{width:100%;min-height:48px}
+}
+@media(max-width:350px){.container{padding-inline:14px}.hero h1{font-size:32px}.footer-bottom small{max-width:none}.footer-main{gap:17px 10px}}
