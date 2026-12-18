@@ -105,3 +105,15 @@ body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
 .mobile-cta .btn{width:100%;min-height:48px}
 }
 @media(max-width:350px){.container{padding-inline:14px}.hero h1{font-size:32px}.footer-bottom small{max-width:none}.footer-main{gap:17px 10px}}
+
+/* Official transparent XSquare logo and expanded business audience. */
+.brand .official-logo{display:block;width:172px;height:auto;max-width:100%;object-fit:contain}
+.footer-brand .official-logo{width:158px}
+.audience{background:linear-gradient(140deg,#182944,#1b2848)}
+.audience-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.audience-card{min-width:0;background:#223450;border:1px solid #40516d;border-radius:13px;padding:17px 15px;position:relative;overflow:hidden}
+.audience-card:before{content:"";display:block;width:24px;height:3px;margin-bottom:12px;border-radius:3px;background:linear-gradient(90deg,#9c64fc,#6198ff)}
+.audience-card h3{font-size:16px;line-height:1.35;margin:0 0 8px}
+.audience-card p{font-size:13px;line-height:1.5;margin:0}
+@media(max-width:900px){.brand .official-logo{width:148px}.desktop-nav{gap:12px}.audience-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:670px){.brand .official-logo{width:145px;height:auto}.footer-brand .official-logo{width:145px}.audience-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.audience-card{padding:13px 12px}.audience-card:last-child{grid-column:1/-1}.audience-card h3{font-size:15px}.audience-card p{font-size:12px}.audience-card:before{margin-bottom:8px}}
