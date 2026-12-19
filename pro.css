@@ -132,3 +132,38 @@ body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
 #payment-logos img[alt="American Express"]{max-height:37px}
 #payment-logos img[alt="Apple Pay"]{height:auto;max-height:33px}
 }
+
+/* Payment and e-invoicing bundle; official buy-now-pay-later marks. */
+.offer>strong{flex-shrink:0}
+.bundle{padding-block:42px;background:#111e38}
+.bundle-panel{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,.87fr);gap:36px;align-items:center;background:radial-gradient(ellipse at 90% 6%,#3d286e,transparent 65%),linear-gradient(145deg,#223654,#182742);border:1px solid #65508c;border-radius:20px;padding:34px 36px;box-shadow:0 14px 32px #070d2133}
+.bundle-copy .eyebrow{color:#c9adff;margin-bottom:10px}
+.bundle-copy h2{margin-bottom:14px}
+.bundle-copy h2 span{color:#c4a4ff}
+.bundle-copy p{margin-bottom:12px;max-width:620px}
+.bundle-copy .btn{margin-top:6px}
+.bundle-visual{display:grid;gap:0;min-width:0}
+.bundle-feature{display:flex;align-items:center;gap:14px;border:1px solid #536386;border-radius:13px;background:#152743;padding:19px}
+.bundle-feature h3{margin:0 0 5px;font-size:19px;line-height:1.3}
+.bundle-feature p{margin:0;font-size:14px;line-height:1.5}
+.bundle-icon{display:grid;place-items:center;flex-shrink:0;width:40px;height:40px;background:linear-gradient(135deg,#7b28e2,#4279ee);border-radius:10px;color:#fff;font-size:22px;font-weight:700}
+.bundle-plus{width:27px;height:27px;display:grid;place-items:center;justify-self:center;color:#eadcff;font-size:22px;font-weight:600;line-height:1}
+.bnpl{margin:19px auto 0;text-align:center}
+.bnpl h3{font-size:16px;color:var(--ink);margin:0 0 10px;font-weight:650}
+.bnpl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:330px;margin:auto}
+.bnpl-grid .logo-tile{height:75px;padding:12px}
+.bnpl-grid .logo-tile img{height:42px;width:auto;max-width:100%;object-fit:contain}
+@media(max-width:670px){
+.bundle{padding-block:25px}
+.bundle-panel{grid-template-columns:minmax(0,1fr);gap:20px;padding:21px 18px;border-radius:16px}
+.bundle-copy h2{font-size:clamp(27px,7.6vw,34px)}
+.bundle-copy .btn{width:100%}
+.bundle-feature{padding:14px 12px;gap:10px}
+.bundle-feature h3{font-size:17px}
+.bundle-feature p{font-size:13px}
+.bundle-icon{width:35px;height:35px;font-size:19px}
+.bnpl-grid{max-width:275px;gap:8px}
+.bnpl-grid .logo-tile{height:64px;padding:9px}
+.bnpl-grid .logo-tile img{height:auto;max-height:36px}
+}
+@media(max-width:350px){.offer>strong{font-size:34px}.offer>strong span{font-size:22px}}
